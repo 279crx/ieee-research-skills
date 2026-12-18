@@ -1,0 +1,14 @@
+interface:
+  display_name: IEEE Theory Reviewer
+  short_description: Audit proofs, counterexamples, and theoretical guarantees
+  default_prompt: Use $ieee-theory-reviewer to audit my manuscript independently and
+    check each disputed inference.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: IEEE Main Results
+  short_description: Derive and repair control and estimation proofs
+  default_prompt: Use $ieee-main-results to repair this proof while preserving the
+    original problem and bounds.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

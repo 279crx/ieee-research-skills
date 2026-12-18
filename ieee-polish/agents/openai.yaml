@@ -1,0 +1,14 @@
+interface:
+  display_name: IEEE Polish
+  short_description: Polish control and estimation papers for IEEE journals
+  default_prompt: Use $ieee-polish to polish this section for my target IEEE journal.
+    Preserve the notation and scope of all claims.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

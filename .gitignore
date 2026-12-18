@@ -1,0 +1,18 @@
+# Keep repository content limited to the six IEEE skills and README.
+/*
+!/.gitignore
+!/README.md
+!/ieee-abstract/
+!/ieee-introduction/
+!/ieee-main-results/
+!/ieee-polish/
+!/ieee-problem-formulation/
+!/ieee-theory-reviewer/
+
+# Local operating-system and editor files.
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env
+.env.*

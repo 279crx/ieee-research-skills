@@ -1,0 +1,14 @@
+interface:
+  display_name: IEEE Transactions Abstract
+  short_description: Draft and verify IEEE Transactions abstracts
+  default_prompt: Use $ieee-abstract to draft an IEEE Transactions abstract from my
+    manuscript and check each claim against the evidence.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

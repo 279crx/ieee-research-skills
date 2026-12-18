@@ -1,0 +1,14 @@
+interface:
+  display_name: IEEE Problem Formulation
+  short_description: Formulate and audit DRO models for IEEE Transactions
+  default_prompt: Use $ieee-problem-formulation to draft the problem formulation and
+    audit its assumptions, information structure, and distributional robustness.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

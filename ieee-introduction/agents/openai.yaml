@@ -1,0 +1,14 @@
+interface:
+  display_name: IEEE Transactions Introduction
+  short_description: Write and audit IEEE Transactions introductions
+  default_prompt: Use $ieee-introduction to write an IEEE Transactions introduction
+    grounded in my manuscript and references.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
